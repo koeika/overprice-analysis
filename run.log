@@ -12295,3 +12295,100 @@ AI推理全文(768字):
 
 需要严格每行一个标签，无额外内容。可以。注意IOPV溢价为负实际折价，称折价。Δ溢价-2.26未触发买入。第一行整体状态。第二行海外影响。第三行关注风险机会。每行不超过40字。中文回复，仅三行。
 ----------------------------------------
+
+============================================================
+运行时间: 2026-12-14 14:30:12 | 模式: intraday
+行情: price=2.618 chg=1.1201235998454968%
+IOPV: 1.912 溢价=36.92%
+NAV: 1.8807 (2026-12-10) 溢价=39.2%
+前日溢价: 32.72%
+Δ溢价: 4.2%
+信号: danger | 🔴 溢价暴涨风险 Δ溢价 +4.20%
+AI: 已分析
+成本: 0.13%/笔 (实际预估（免五+万1.5+0.1%滑点）)
+预估净收益: -0.13%/笔
+AI分析: [概况]
+溢价36.92%属极端高位，回落中仍严重高估，追高风险极大。
+
+[海外]
+费半+4.24%、纳指+1.28%，海外情绪偏强但撑不住近37%溢价。
+
+[关注]
+建议减仓观望，紧盯溢价收敛速度及盘中是否出现跌停式回归。
+AI推理全文(717字):
+The user wants a short analysis in strict format, three lines, each under 40 characters (Chinese chars). Note: IOPV premium 36.92% extremely high, Δ溢价 +4.20% "收缩中" — actually +4.20% widening? It says 收缩中 (contracting). Hmm, Δ溢价 +4.20% labeled 收缩中 - ambiguous but follow given label. Actually the premium is huge 36.92%, high risk. 海外大涨，费半+4.24%支持。但溢价过高，建议减仓/观望。
+
+Keep each line under 40 chars.
+
+[概况] 溢价36.92%严重高企，追高风险极大。
+[海外] 纳指费半大涨，短期支撑情绪但难撑近37%溢价。
+
+Hmm 40 chars limit per line—count roughly.
+
+Line1: "溢价36.92%严重偏高，属极端风险区。" ok
+Line2: "海外科技股走强，但难支撑近37%溢价。" ok
+Line3: "建议减仓观望，关注溢价能否快速收敛至10%内。" ok
+
+Note Δ溢价 +4.20% 收缩中 — maybe means premium is contracting. But 36.92% still high. I'll mention 溢价回落中但绝对水平过高. Keep simple.
+----------------------------------------
+
+============================================================
+运行时间: 2026-12-14 14:30:18 | 模式: intraday
+行情: price=1.54 chg=0.7853403141361263%
+IOPV: 1.5206 溢价=1.28%
+NAV: 1.5994 (2026-12-10) 溢价=-3.71%
+前日溢价: -3.82%
+Δ溢价: 5.1%
+信号: strong_buy | 🟢 强烈买入！ Δ溢价 +5.10%
+AI: 已分析
+成本: 0.13%/笔 (实际预估（免五+万1.5+0.1%滑点）)
+预估净收益: 0.22%/笔
+AI分析: [置信度] 中  
+[相似度] 最相似历史日（83%/80%/78%）均亏，当前溢价1.28%高于其0.1%-0.8%。  
+[海外] 日经、韩股、台股上涨且权重股多数涨，但富时亚太-1.85%拖累，支撑中性。  
+[风险] Δ溢价高企且相似历史日均亏，IOPV溢价1.28%下追高回撤风险大。
+AI推理全文(3763字):
+We need answer in Chinese strictly four lines labels. Need analyze. Need determine confidence. Data: current price +0.79, IOPV premium 1.28%, Δ溢价 +5.10%, strong_buy, historical win rate 48% for Δ premium >2%; most similar history all losses, similarity high. Overseas mostly positive except ASX and FTSE Asia -1.85; weights mostly positive (SK Hynix, Toyota, TSMC, Sony up; Samsung small; negative Nintendo/AIA). Premium 1.28 not extreme? Δ溢价 5.1% maybe high. Similar historical days had lower premium 0.1-0.8 and losses. Need confidence likely low or medium? Criteria: high requires overseas普涨 + weights多数涨 + historical similar majority profit + premium non-extreme. Not high due similar losses, FTSE Asia weak, premium elevated vs similar. Medium: partial conditions: overseas mixed-positive, weights mostly up, historical similar losses. Low: overseas偏弱 + weights多数跌 + history losses + premium extreme. Here overseas not weak, weights mostly up, history losses, premium moderate not extreme. Since history similar all losing but current premium higher (1.28 vs 0.1-0.8), Δ similar. Signal strong_buy but historical胜率 48. I'd say 中 or 低? Criteria low if overseas偏弱+weights多数跌+历史相似日亏损+溢价极端. Not all. Medium is partial. But similar historical majority losses is negative, premium elevated. There are positive overseas and weights. So confidence 中? However "相似历史交易日多数亏损，需谨慎" maybe lower confidence. Need final [置信度] <高/中/低，一个词>. likely 中. Need similarity 1 sentence: 与2026-12-08等高度相似（83%/80%/78%），但当前溢价1.28%明显高于这些交易日0.1%-0.8%。 Good.
+
+[海外] 日经/KOSPI/台股等上涨且权重股多数涨，但富时亚太跌1.85%，海外支撑偏中性。 <=40 chars? Need each line no more than 40 Chinese chars? "日经韩股台股上涨、权重多数涨，但富时亚太-1.85%形成拖累，支撑偏中性。" Count ~35. Good.
+
+[风险] 最大风险是Δ溢价高企而IOPV溢价1.28%叠加相似历史日亏损，追高易回撤。 Need <=40. Good.
+
+Confidence? Let's evaluate: Similarity high but all losses. Current premium higher (more expensive) than similar, could worsen. But overseas supports. If "中" maybe okay. The label line only one word. Need four lines exact. Use no extra. Ensure [置信度] line: [置信度]\n中? They said each line one label. Format:
+[置信度]
+中
+[相似度]
+...
+But "四行（每行一个标签）" means four lines each with label and content? Examples show labels in brackets then content next? Actually prompt: 严格按格式输出四行（每行一个标签，不超过40字）：
+[置信度]
+<高/中/低，一个词>
+
+[相似度]
+<1句话...>
+
+This implies 8 lines? They say 四行 but labels and content on separate lines? They likely expect four lines each label plus value? The format shows label line then value line, but says four lines one label per line. Need produce exactly four lines, each line starts [标签] content. To satisfy "每行一个标签" and not extra lines:
+[置信度] 中
+[相似度] 与2026-12-08等高度相似（83%/80%/78%），但当前溢价1.28%高于其0.1%-0.8%。
+[海外] 日经韩股台股上涨、权重股多数涨，但富时亚太-1.85%拖累，支撑偏中性。
+[风险] 最大风险是Δ溢价高企叠加相似历史日亏损，追高易回撤。
+
+Check length each <=40 Chinese chars? [置信度] 中 (5). Similarity: "与2026-12-08等高度相似（83%/80%/78%），但当前溢价1.28%高于其0.1%-0.8%。" Count Chinese plus digits maybe 42? Let's count: 与1 2026-12-08? 10 chars? Might exceed. Need shorten: "与历史最相似日高度相似，但当前溢价1.28%高于其0.1%-0.8%。" Count ~31. Good. Include similarity days? "最相似83%/80%/78%均亏，当前溢价1.28%高于其0.1%-0.8%。" Count ~33. Good.
+
+[海外] "日经、韩股、台股上涨且权重股多数涨，但富时亚太-1.85%拖累，支撑中性。" Count ~37? Good.
+[风险] "Δ溢价高企且相似历史日均亏，IOPV溢价1.28%下追高回撤风险大。" Count ~31.
+
+Confidence: 中? The criteria medium: partial conditions. Yes.
+
+Need final only four lines. No reasoning. Ensure no markdown? Fine. 
+Need "置信度 [中]" not one word? They asked label and value. Use exactly:
+[置信度] 中
+[相似度] 最相似83%/80%/78%均亏，当前溢价1.28%高于其0.1%-0.8%。
+[海外] 日经、韩股、台股上涨且权重股多数涨，但富时亚太-1.85%拖累，支撑中性。
+[风险] Δ溢价高企且相似历史日均亏，IOPV溢价1.28%下追高回撤风险大。
+
+Check [相似度] maybe "最相似83%/80%/78%均亏" unclear. Better: "最相似历史日（83%/80%/78%）均亏，当前溢价1.28%高于其0.1%-0.8%。" Count ~38. Good.
+Need not exceed 40字 per line; line includes label? The content maybe 35. OK.
+
+Let's final. 
+
+----------------------------------------
