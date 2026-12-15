@@ -12461,3 +12461,29 @@ AI分析: [置信度]
 AI推理全文(168字):
 需按格式四行。判定置信度：海外普遍跌，权重股多数跌，历史相似多数亏损，但IOPV溢价仅0.11%非极端；Δ溢价+3.70%较高。信号strong_buy但历史胜率47%。相似日三个均亏，差异是今日IOPV溢价+0.11%低于相似日1.9%但高于-0.5/-0.2；Δ3.7%高于相似日。整体低置信度。输出每行标签内容不超40字，总四行。
 ----------------------------------------
+
+============================================================
+运行时间: 2026-12-15 19:00:15 | 模式: daily
+行情: price=1.519 chg=-1.4915693904020837%
+IOPV: 1.5162 溢价=0.18%
+NAV: 1.5341 (2026-12-11) 溢价=-0.98%
+前日溢价: -3.59%
+Δ溢价: 3.77%
+信号: strong_buy | 🟢 强烈买入！ Δ溢价 +3.77%
+AI: 已分析
+成本: 0.13%/笔 (实际预估（免五+万1.5+0.1%滑点）)
+预估净收益: 0.19%/笔
+AI分析: [置信度]
+低
+
+[相似度]
+与历史相似日Δ溢价接近但当前更高，溢价0.18%非极端；三例均亏，相似度56%左右。
+
+[海外]
+不支撑，亚太主要指数普跌且韩国、台湾、富时亚太跌幅较大，权重股多数下跌。
+
+[风险]
+海外普跌叠加历史相似日亏损，买入信号或受情绪拖累而失效。
+AI推理全文(681字):
+Need answer four lines Chinese, each label and content ≤40字. Need decide confidence. Conditions: overseas weak uniformly, weights mostly down, historical similar days losses, though current signal strong_buy and Δ溢价+3.77% historical win 47%. Premium 0.18% not extreme but odds poor and overseas weak. Confidence low. Similarity: similar Δ溢价 higher? historical Δ2.3-3.1 vs current 3.77, premiums mixed, all losses, similarity ~56-57. Overseas no support. Risk max: overseas risk aversion continuing, high premium mean reversion? Current IOPV premium 0.18% modest, Δ溢价 +3.77 means premium increased? Need concise. Output strictly four lines tags. Each under 40 Chinese chars perhaps.
+----------------------------------------
